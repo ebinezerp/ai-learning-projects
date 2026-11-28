@@ -1,0 +1,43 @@
+{
+  "summary": "The restaurant operations team met to address customer feedback on the new lunch thali and slow service during the 1 PM rush. Key issues included kitchen overload from dine-in and delivery orders, delayed delivery items, and the paneer starter being too spicy. Ravi will review kitchen staffing by Friday, Meena will analyze delivery order data by Monday, and Chef Anand will test a milder paneer version. A temporary server will be added during weekday lunch hours for two weeks, with Suresh confirming part-time staff availability by tomorrow evening. Wait times will be reviewed post-trial before permanent staffing changes.",
+  "mentionedPersons": [
+    "Chef Anand",
+    "Meena",
+    "Ravi",
+    "Suresh"
+  ],
+  "actionItems": [
+    {
+      "title": "Review kitchen staffing schedule",
+      "issue": "Kitchen receiving too many dine-in and delivery orders causing delays",
+      "action": "Review kitchen staffing schedule and suggest changes",
+      "responsible": "Ravi",
+      "due": "Friday"
+    },
+    {
+      "title": "Analyze delivery order data",
+      "issue": "Repeated complaints about slow service during 1 PM rush",
+      "action": "Analyze order data from delivery platforms to identify busiest time slots and delayed items",
+      "responsible": "Meena",
+      "due": "Monday morning"
+    },
+    {
+      "title": "Test milder paneer starter",
+      "issue": "Paneer starter was too spicy for some customers",
+      "action": "Test a milder version of the paneer starter while keeping the original version available on request",
+      "responsible": "Chef Anand",
+      "due": "Not Stated"
+    },
+    {
+      "title": "Confirm part-time staff availability",
+      "issue": "Need temporary server during weekday lunch hours",
+      "action": "Contact two part-time staff members and confirm availability",
+      "responsible": "Suresh",
+      "due": "Tomorrow evening"
+    }
+  ],
+  "decisionsAndDeferredWork": [
+    "Decision: Add temporary server during weekday lunch hours for two weeks. Deferred work: Review customer wait times post-trial period before permanent staffing changes.",
+    "Decision: Keep original paneer starter available while testing a milder version. Reason: Some customers found the paneer starter too spicy."
+  ]
+}

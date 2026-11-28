@@ -1,0 +1,47 @@
+1. Summary
+
+The restaurant operations team reviewed customer feedback from the last two weeks. Guests praised the new lunch thali but reported slow service during the 1 PM rush, when dine-in and delivery orders arrive at the same time. Some customers also found the paneer starter too spicy. The team decided to add one temporary server during weekday lunch hours for two weeks and review customer wait times after the trial before making a permanent staffing change.
+
+2. Mentioned Persons
+
+1. Chef Anand
+2. Meena
+3. Ravi
+4. Suresh
+
+3. Action Items
+
+1. Review kitchen staffing and suggest changes
+    a. Issue: Simultaneous dine-in and delivery orders cause slow service during the 1 PM rush.
+    b. Action: Review the kitchen staffing schedule and suggest changes.
+    c. Responsible: Ravi
+    d. Due: Friday (suggest changes)
+
+2. Analyze delivery orders and share the report
+    a. Issue: The busiest time slots and most delayed items need to be identified.
+    b. Action: Analyze order data from the delivery platforms to identify the busiest time slots and most delayed items, then share the report.
+    c. Responsible: Meena
+    d. Due: Monday morning (share the report)
+
+3. Test a milder paneer starter
+    a. Issue: Some customers found the paneer starter too spicy.
+    b. Action: Test a milder version while keeping the original available on request.
+    c. Responsible: Chef Anand
+    d. Due: Not Stated
+
+4. Confirm part-time staff availability
+    a. Issue: The team needs one temporary server for its weekday lunch staffing trial.
+    b. Action: Contact two part-time staff members and confirm availability.
+    c. Responsible: Suresh
+    d. Due: Tomorrow evening (confirm availability)
+
+5. Review wait times after the staffing trial
+    a. Issue: The team needs to review customer wait times before making a permanent staffing change.
+    b. Action: Review customer wait times again after the trial.
+    c. Responsible: Restaurant operations team (no individual named)
+    d. Due: After the trial period (before any permanent staffing change)
+
+4. Decisions and Deferred Work
+
+1. Add one temporary server during weekday lunch hours for the next two weeks.
+2. Defer any permanent staffing change until after the trial and the customer wait-time review.

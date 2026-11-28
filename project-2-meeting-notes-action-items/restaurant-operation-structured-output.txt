@@ -1,0 +1,38 @@
+People Mentioned:
+
+1. Ravi
+2. Meena
+3. Anand 
+4. Suresh 
+
+Summary: Restaurant team meeting about customer feedback on last two week and decide to do the changes for next two weeks as trail period and review how it works before making the changes permanent. 
+
+Action Items:
+
+1. Customer complaints on slow service
+    
+    Issue: During 1 PM run hour, delay in the customer service due to many dine-in and delivery oders. 
+    Action: 
+    i. Review kitchen staffing schedule and suggest changes 
+    Responsible: Ravi 
+    Due: Friday
+    ii. Analyze order data from delivery platforms to identify the busiest time slots and most delayed items. 
+    Responsible: Meena
+    Due: Monday morning
+    iii. Add two temporary staff on weekday lunch after confirming there availability
+    Responsible: Suresh
+    Due: Next day evening
+
+
+2. Feedback on paneer starter being too spicy.
+
+    Issue: Customer complaints on Panner Starter being too spicy.
+    Action: Test on milder version for the trail period keep the original one on customer demand.
+    Responsible: Anand 
+    Due: Not Stated.
+
+
+Decisions:
+
+Reconvine again trail period before making permanent staffing changes. 
+

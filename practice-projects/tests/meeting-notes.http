@@ -1,0 +1,18 @@
+### POST
+# @timeout 5 m
+POST http://localhost:8080/meeting-notes
+Content-Type: application/json
+
+{
+  "notes": "The backend team met to plan the next sprint for the customer-service application. Priya said the highest priority is fixing the intermittent timeout issue in the order lookup API because it is affecting checkout during peak traffic. Arjun agreed to investigate the database query plan and check whether the new index added last month is being used correctly. He said he can share findings by Wednesday.\nMeera will update the API contract for the customer profile endpoint because the mobile team needs the new loyalty status field before their next release. She will create the pull request by Friday. Daniel mentioned that the deployment pipeline is still taking too long, especially during integration tests. He will review the slow test cases and propose improvements next Monday.\nThe team decided not to start the notification-service refactor this sprint because the current production issues are more urgent. Priya will create a follow-up ticket for the refactor and move it to the backlog. Everyone agreed that the sprint goal is to improve checkout stability and unblock the mobile release.I have"
+}
+
+
+### POST
+# @timeout 5 m
+POST http://localhost:8080/meeting-notes
+Content-Type: application/json
+
+{
+  "notes": "The restaurant operations team met to discuss customer feedback from the last two weeks. Several guests praised the new lunch thali, but there were repeated complaints about slow service during the 1 PM rush. Ravi said the kitchen is receiving too many dine-in and delivery orders at the same time, which is causing delays. He will review the kitchen staffing schedule and suggest changes by Friday. Meena will analyze order data from the delivery platforms to identify the busiest time slots and the most delayed items. She will share the report by Monday morning. The team also discussed feedback that the paneer starter was too spicy for some customers. Chef Anand agreed to test a milder version while keeping the original version available on request. The team decided to add one temporary server during weekday lunch hours for the next two weeks. Suresh will contact two part-time staff members and confirm availability by tomorrow evening. They will review customer wait times again after the trial period before making a permanent staffing change."
+}

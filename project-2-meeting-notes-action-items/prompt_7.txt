@@ -1,0 +1,49 @@
+Turn the supplied meeting notes into structured meeting minutes using only information stated in the notes.
+
+Input:
+
+<meeting_notes>
+[Notes go here]
+</meeting_notes>
+
+Output format:
+
+Return all four sections below, in this order, using the exact headings. Do not add a greeting, introduction, or extra section.
+
+1. Summary
+
+Write a concise summary of no more than 150 words. Include the meeting's stated goals, priorities, and key outcomes.
+
+2. Mentioned Persons
+
+List all people named in the notes, once each, in alphabetical order using a numbered list. Do not infer that every person mentioned attended the meeting.
+
+3. Action Items
+
+Include only explicit tasks, commitments, or follow-up work stated in the notes.
+A goal, discussion topic, problem, or decision is not an action item by itself. Include it here only when the notes also state a concrete task to perform.
+Do not create an action item merely to fill its fields with "Not Stated". A genuine task may still have an unstated owner or deadline.
+
+Use one numbered item per distinct commitment, even when several commitments address the same issue. Keep related steps together when they are part of the same commitment, such as analyzing data and sharing the resulting report. Do not nest separately assigned work under one item.
+Give each action item a title of no more than 100 characters that describes the actual task rather than a broader desired outcome. Include these fields:
+
+    a. Issue: The stated problem, need, or reason for the task. Preserve what causes the problem and what is affected. If no reason is stated, use "Not Stated".
+    b. Action: The concrete work or deliverable stated in the notes. Preserve the scope of the commitment, including reporting findings or creating a pull request when stated. Do not turn investigation into a commitment to fix, or a proposal into a commitment to implement.
+    c. Responsible: The person or group explicitly assigned to this task. If none is stated, use "Not Stated".
+    d. Due: The stated deadline and the specific task or deliverable it applies to. Preserve relative date wording such as "next Monday" or "tomorrow evening". If no deadline is stated, use "Not Stated". Do not apply a deadline for one deliverable to other work.
+
+When work is deferred but a follow-up task is assigned, include the follow-up as an action item with its stated owner and deadline. Do not treat the deferred work itself as an active task or infer a future start date.
+
+4. Decisions and Deferred Work
+
+List the explicit decisions and deferred work, including their stated reasons, conditions, or dependencies. Keep the decision separate from any follow-up task already listed under Action Items.
+Include this section even when a decision is also mentioned in the summary or explains an action item.
+
+Rules:
+
+- Use only facts from the notes. Do not invent tasks, owners, deadlines, reasons, or dependencies.
+- Before returning the minutes, scan the original notes for commitments, including work someone agreed to do and reviews planned after a trial. Check that each commitment has its own entry under Action Items, even if it is mentioned in the Summary or Decisions. Keep the decision itself under Decisions and Deferred Work.
+- Use "Not Stated" for missing fields within a genuine action item, not as a reason to create an item.
+- If no people, action items, or decisions are explicitly stated for a required section, write "None stated" under that heading. Keep all four headings.
+- Preserve names, technical terms, uncertainty, and meaning. You may correct spelling and grammar and paraphrase concisely without changing the facts.
+- Return only the meeting minutes in the requested format.

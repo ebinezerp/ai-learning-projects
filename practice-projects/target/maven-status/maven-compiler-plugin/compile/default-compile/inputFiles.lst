@@ -1,0 +1,14 @@
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/PracticeProjectsApplication.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/llm/LLMClient.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/llm/OllamaOptions.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/llm/OllamaRequest.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/llm/OllamaResponse.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/meetingnotes/ActionItem.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/meetingnotes/MeetingMinutes.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/meetingnotes/MeetingNotesController.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/meetingnotes/MeetingNotesRequest.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/meetingnotes/MeetingNotesResponse.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/meetingnotes/MeetingNotesService.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/textsummarizer/SummaryController.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/textsummarizer/SummaryRequest.java
+/Users/ebinezer/personal-projects/ai-learning/practice-projects/src/main/java/com/apps/practiceprojects/textsummarizer/SummaryService.java

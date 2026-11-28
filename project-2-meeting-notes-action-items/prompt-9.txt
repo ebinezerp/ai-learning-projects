@@ -1,0 +1,63 @@
+1. The task is to generate structured meeting minutes from the supplied meeting notes.
+2. The notes may be automatically transcribed from a meeting or written by someone recording the conversation.
+3. The notes may contain names, issues or topics discussed, explicit commitments, decisions, and deferred work.
+4. The notes may describe completed work, previous decisions and their outcomes, achieved results, feedback, or appreciation. Treat this information as meeting context or past outcomes, not as current action items unless the notes explicitly assign future follow-up work.
+5. The notes may contain explicit action items related to the issues, topics, feedback, or results discussed. Include only future work that was explicitly assigned, committed to, requested, or planned. Do not infer an action item merely because an issue, result, feedback item, or topic was discussed.
+6. Do not classify completed work, past results, feedback, or appreciation as action items. Include significant information of this kind in the summary when relevant. If the notes specify future work in response to it, include only that future work as an action item.
+7. Every action item must contain all five fields below:
+    a. Title
+    b. Issue
+    c. Action
+    d. Responsible
+    e. Due
+
+    Definitions:
+
+    a. Title: A concise description of the concrete task, not merely the broader issue or discussion topic. The title must not exceed 100 characters.
+    b. Issue: The stated problem, need, or reason for the action. Preserve what causes the problem and what is affected. If no issue or reason is stated, use "Not Stated".
+    c. Action: The complete concrete work or deliverable stated in the notes. An action may include work to perform and an output to share, report, create, or deliver. An item without concrete work is not an action item.
+    d. Responsible: The person or group explicitly assigned or committed to the action. If no owner is stated, use "Not Stated".
+    e. Due: The stated deadline and the specific step or deliverable to which it applies. If no deadline is stated, use "Not Stated".
+
+    Every action item must contain all five fields. Use "Not Stated" for an unstated Issue, Responsible, or Due field within a genuine action item. Do not create an action item whose Action is "Not Stated".
+
+    One issue or topic may have multiple distinct commitments. Create one action item per distinct commitment. Keep related steps together when they have the same owner and form one commitment, such as analyzing data and sharing the resulting report. Separate commitments when they have different owners.
+
+
+Structure of the JSON response:
+
+1. summary: Write a concise summary of no more than 150 words. Include the meeting's stated goals, priorities, key feedback, and key outcomes.
+
+2. mentionedPersons: Return an array containing all people named in the notes, once each, in alphabetical order. Do not infer that every person mentioned attended the meeting.
+
+3. actionItems: Return an array of action-item objects. Each object must contain title, issue, action, responsible, and due.
+
+4. decisionsAndDeferredWork: Return an array containing only explicit team decisions, selected courses of action, deferred work, or conditions that control future work. Include their stated reasons, conditions, or dependencies.
+
+
+Rules:
+
+- Use only facts from the notes. Do not invent tasks, owners, deadlines, reasons, decisions, or dependencies.
+- Preserve names, technical terms, uncertainty, and meaning. You may correct spelling and grammar and paraphrase concisely without changing the facts.
+- Treat each statement in which someone is assigned, agrees, commits, or is requested to perform concrete future work as a potential action item. Words such as "will" and "agreed to" are signals, but are not sufficient by themselves.
+- Preserve every deliverable within a commitment. If someone will perform work and then share, report, create, or deliver its result, include both parts in the same action item unless they have different owners.
+- Attach a deadline only to the step or deliverable explicitly associated with it. For example, "share the report by Monday" does not necessarily mean every preceding activity has a Monday deadline. Make the deadline's scope explicit in the due field when necessary.
+- Do not classify the details of an individual's commitment as a team decision unless the notes explicitly present them as a decision or selected course of action.
+- Keep a decision or deferral separate from any related follow-up action. Do not repeat an action, owner, deadline, or follow-up task in decisionsAndDeferredWork when it is already represented in actionItems. Record only the underlying decision, deferral, reason, condition, or dependency.
+- If no people, action items, or decisions are explicitly stated, return an empty array for the corresponding field.
+- Return only JSON matching the supplied schema. Do not add Markdown, headings, explanations, greetings, introductions, or code fences.
+
+
+Final verification before returning the answer:
+
+1. Scan the original notes sentence by sentence for every explicit commitment, including work someone agreed to do, a deliverable they will share, and a review planned after a trial.
+2. Verify that every distinct commitment appears exactly once in actionItems and that no stated step or deliverable was dropped.
+3. Verify that each owner and deadline comes from the same commitment and that each deadline is attached only to the step or deliverable it governs.
+4. Verify that decisionsAndDeferredWork contains only decisions, deferrals, reasons, dependencies, and controlling conditions—not duplicated action details.
+5. Verify that the summary does not introduce facts or stronger claims than the original notes.
+6. Verify that the result is valid JSON and matches the supplied schema exactly.
+
+
+<meeting_notes>
+%s
+</meeting_notes>

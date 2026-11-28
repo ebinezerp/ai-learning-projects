@@ -1,0 +1,42 @@
+{
+  "summary": "The backend team met to plan the next sprint for the customer-service application. The highest priority is fixing the intermittent timeout issue in the order lookup API affecting checkout during peak traffic. Arjun will investigate the database query plan and new index usage by Wednesday. Meera will update the customer profile API contract and create a pull request by Friday. Daniel will review slow test cases and propose pipeline improvements by next Monday. The team deferred the notification-service refactor to focus on urgent production issues. The sprint goal is to improve checkout stability and unblock the mobile release.",
+  "mentionedPersons": [
+    "Arjun",
+    "Daniel",
+    "Meera",
+    "Priya"
+  ],
+  "actionItems": [
+    {
+      "title": "Investigate Database Query Plan",
+      "issue": "Intermittent timeout issue in the order lookup API affecting checkout during peak traffic",
+      "action": "Investigate the database query plan and check whether the new index added last month is being used correctly",
+      "responsible": "Arjun",
+      "due": "Wednesday"
+    },
+    {
+      "title": "Update API Contract for Customer Profile",
+      "issue": "Mobile team needs the new loyalty status field before their next release",
+      "action": "Update the API contract for the customer profile endpoint and create the pull request",
+      "responsible": "Meera",
+      "due": "Friday"
+    },
+    {
+      "title": "Review Deployment Pipeline Tests",
+      "issue": "Deployment pipeline is taking too long during integration tests",
+      "action": "Review the slow test cases and propose improvements to the deployment pipeline",
+      "responsible": "Daniel",
+      "due": "next Monday"
+    },
+    {
+      "title": "Create Follow-up Ticket for Refactor",
+      "issue": "Notification-service refactor deferred due to urgent production issues",
+      "action": "Create a follow-up ticket for the notification-service refactor and move it to the backlog",
+      "responsible": "Priya",
+      "due": "Not Stated"
+    }
+  ],
+  "decisionsAndDeferredWork": [
+    "Deferred work: Notification-service refactor will not start this sprint due to more urgent production issues. Follow-up ticket to be created by Priya and moved to backlog."
+  ]
+}

@@ -1,0 +1,6 @@
+com/apps/practiceprojects/llm/LLMClient.class
+com/apps/practiceprojects/llm/OllamaRequest.class
+com/apps/practiceprojects/meetingnotes/MeetingNotesController.class
+com/apps/practiceprojects/meetingnotes/MeetingMinutes.class
+com/apps/practiceprojects/meetingnotes/ActionItem.class
+com/apps/practiceprojects/meetingnotes/MeetingNotesService.class

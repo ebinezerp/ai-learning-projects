@@ -1,4 +1,6 @@
 package com.apps.practiceprojects.llm;
 
-public record OllamaResponse(String response) {
+import com.fasterxml.jackson.annotation.JsonProperty;
+
+public record OllamaResponse(String response, @JsonProperty("done_reason") String doneReason) {
 }
