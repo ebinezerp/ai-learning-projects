@@ -1,0 +1,47 @@
+People mentioned:
+
+1. Ananya
+2. Kavya
+3. Nisha
+4. Rohit
+
+Summary: The marketing team prepared the launch campaign for the new premium subscription plan. The campaign message will focus on time savings, priority support, and better reporting features. Ananya will draft the landing page copy, Rohit will prepare three customer-specific email variants, and Kavya will coordinate the campaign graphics. The team decided not to mention final pricing until the finance team confirms the discount structure. The launch is tentatively planned for the 28th but may change if pricing approval is delayed.
+
+Action Items:
+
+1. Draft campaign landing page copy
+
+    Issue: The launch campaign needs a clear main message for the new premium subscription plan.
+    Action: Draft the campaign landing page copy and share it with the design team for review.
+    Responsible: Ananya
+    Due: Thursday (draft the landing page copy)
+
+2. Prepare email variants for existing customers
+
+    Issue: The email campaign requires different messages for the three existing-customer segments.
+    Action: Prepare the first draft of three email variants for existing customers: one for free users, one for trial users, and one for current paid users who may upgrade.
+    Responsible: Rohit
+    Due: Friday afternoon (first draft)
+
+3. Create landing page and email campaign graphics
+
+    Issue: Banner graphics are needed for the landing page and email campaign.
+    Action: Coordinate with the design team to create banner graphics for the landing page and email campaign and ensure that the design assets are ready.
+    Responsible: Kavya
+    Due: Next Tuesday (design assets ready)
+
+4. Confirm approved pricing details
+
+    Issue: Approved pricing details are required before final pricing can be mentioned in the campaign.
+    Action: Check with finance and provide the approved pricing details.
+    Responsible: Nisha
+    Due: Monday (provide approved pricing details)
+
+
+Decisions and deferred work:
+
+1. The campaign message should focus on time savings, priority support, and better reporting features.
+2. Avoid mentioning final pricing until the finance team confirms the discount structure.
+3. The campaign launch is tentatively planned for the 28th, but the date may change if pricing approval is delayed.
+
+

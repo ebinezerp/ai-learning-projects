@@ -1,0 +1,43 @@
+{
+  "summary": "The marketing team discussed preparations for launching a new premium subscription plan. Key focus areas include emphasizing time savings, priority support, and enhanced reporting features. Ananya will draft landing page copy by Thursday, Rohit will prepare three email variants by Friday, and Kavya will coordinate design assets for landing pages and emails by Tuesday. Nisha will confirm pricing details with finance by Monday. The launch is tentatively scheduled for the 28th, but may be delayed if pricing approval is pending. The team agreed to withhold final pricing details until finance confirms the discount structure.",
+  "mentionedPersons": [
+    "Ananya",
+    "Rohit",
+    "Kavya",
+    "Nisha"
+  ],
+  "actionItems": [
+    {
+      "title": "Draft landing page copy",
+      "issue": "Main message focus on time savings, priority support, and better reporting features",
+      "action": "Draft campaign landing page copy",
+      "responsible": "Ananya",
+      "due": "Thursday"
+    },
+    {
+      "title": "Prepare email variants",
+      "issue": "Main message focus on time savings, priority support, and better reporting features",
+      "action": "Prepare three email variants for existing customers",
+      "responsible": "Rohit",
+      "due": "Friday afternoon"
+    },
+    {
+      "title": "Coordinate design assets",
+      "issue": "Main message focus on time savings, priority support, and better reporting features",
+      "action": "Create banner graphics for landing page and email campaign",
+      "responsible": "Kavya",
+      "due": "Next Tuesday"
+    },
+    {
+      "title": "Confirm pricing details",
+      "issue": "Avoid mentioning final pricing until finance confirms discount structure",
+      "action": "Check with finance team and provide approved pricing details",
+      "responsible": "Nisha",
+      "due": "Monday"
+    }
+  ],
+  "decisionsAndDeferredWork": [
+    "Agreed to avoid mentioning final pricing until finance team confirms discount structure (controlled by pricing approval status).",
+    "Campaign launch date is tentatively planned for the 28th, but may change if pricing approval is delayed."
+  ]
+}

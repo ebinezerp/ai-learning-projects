@@ -1,4 +1,5 @@
 ### POST
+# engineering-team-meeting-notes
 # @timeout 5 m
 POST http://localhost:8080/meeting-notes
 Content-Type: application/json
@@ -9,10 +10,23 @@ Content-Type: application/json
 
 
 ### POST
+# restaurant-operations-meeting-notes
 # @timeout 5 m
 POST http://localhost:8080/meeting-notes
 Content-Type: application/json
 
 {
   "notes": "The restaurant operations team met to discuss customer feedback from the last two weeks. Several guests praised the new lunch thali, but there were repeated complaints about slow service during the 1 PM rush. Ravi said the kitchen is receiving too many dine-in and delivery orders at the same time, which is causing delays. He will review the kitchen staffing schedule and suggest changes by Friday. Meena will analyze order data from the delivery platforms to identify the busiest time slots and the most delayed items. She will share the report by Monday morning. The team also discussed feedback that the paneer starter was too spicy for some customers. Chef Anand agreed to test a milder version while keeping the original version available on request. The team decided to add one temporary server during weekday lunch hours for the next two weeks. Suresh will contact two part-time staff members and confirm availability by tomorrow evening. They will review customer wait times again after the trial period before making a permanent staffing change."
+}
+
+
+
+### POST
+# marketing-team-meeting-notes
+# @timeout 5 m
+POST http://localhost:8080/meeting-notes
+Content-Type: application/json
+
+{
+    "notes": "The marketing team met to prepare the launch campaign for the new premium subscription plan. Ananya explained that the main message should focus on time savings, priority support, and better reporting features. She will draft the campaign landing page copy by Thursday and share it with the design team for review. Rohit will prepare three email variants for existing customers: one for free users, one for trial users, and one for current paid users who may upgrade. He said the first draft will be ready by Friday afternoon. Kavya will coordinate with the design team to create banner graphics for the landing page and email campaign. The design assets should be ready by next Tuesday.  The team agreed to avoid mentioning final pricing until the finance team confirms the discount structure. Nisha will check with finance and provide the approved pricing details by Monday. The campaign launch is tentatively planned for the 28th, but the date may change if pricing approval is delayed."
 }
