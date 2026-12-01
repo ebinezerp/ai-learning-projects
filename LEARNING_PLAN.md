@@ -28,7 +28,7 @@ Learn how a gold dataset is created by experiencing taxonomy overlap, annotation
 - Medium-complex practice note: `warehouse-operations-planning-meeting.txt`
 - Complex practice note: `data-migration-steering-meeting.txt`
 
-The three new practice notes are stored under `practice-projects/src/test/resources/classification/source-notes/` and intentionally have no gold answers.
+The three new practice notes are stored under `project-3-meeting-statement-classifier/source-notes/` and intentionally have no gold answers.
 
 ### Next learning cycle
 

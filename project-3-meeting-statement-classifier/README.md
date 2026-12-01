@@ -13,7 +13,7 @@ Milestone 1 is active. The current gold dataset has 16 examples drawn from engin
 ## Current Artifacts
 
 - Dataset: `../practice-projects/src/test/resources/classification/gold-statements-v1.json`
-- Practice source notes: `../practice-projects/src/test/resources/classification/source-notes/`
+- Practice source notes: `source-notes/`
 - Annotation guidelines: not yet frozen; the learner will create a minimal draft before annotating the new notes.
 
 ## Tutor Workflow
