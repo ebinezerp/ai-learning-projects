@@ -1,0 +1,17 @@
+The data migration steering committee met to assess whether the customer-account migration could begin on the originally proposed weekend. Nila reported that reconciliation tests passed for active customer accounts but failed for approximately three percent of archived accounts. The failures appear to involve records created before the 2018 billing-system upgrade, although the engineering team has not confirmed the cause.
+
+Marcus said the migration scripts could exclude archived accounts temporarily, allowing active accounts to move on schedule. Elena warned that splitting the migration would require customer support to search two systems when responding to historical billing questions. Support handled fewer than twenty such requests last month, but she was concerned that agents might use the wrong system without additional instructions.
+
+The committee decided to migrate active accounts on the proposed weekend, provided that the final rehearsal produces no new critical reconciliation errors. Archived accounts will remain in the legacy system until their failures are understood. This decision will be reconsidered if the rehearsal success rate falls below 99.5 percent.
+
+Marcus will run the final rehearsal on Thursday night and publish the reconciliation report before 10 AM Friday. If critical errors are found, he must notify Nila and Elena immediately rather than waiting for the report. Nila will make the final go-or-no-go call at noon on Friday after reviewing the report with the compliance team.
+
+Elena agreed to prepare temporary support instructions covering how to search both systems. She will share a draft with the support leads by Wednesday. The instructions should only be distributed to all agents if the migration receives final approval. No owner was assigned to distribute them after approval.
+
+The committee discussed deleting duplicate contact records during migration. Compliance advised against automatic deletion because some apparently duplicated records contain separate consent histories. The deletion work was removed from the migration scope and placed in a later data-quality initiative. Someone from the data governance group still needs to define the review process, but no individual owner or deadline was selected.
+
+Jon proposed keeping the legacy system writable for forty-eight hours after migration as a safety measure. Marcus argued that allowing writes in both systems could create conflicting account balances. The committee did not choose either option. Nila asked both teams to document the operational risks before Friday's go-or-no-go review.
+
+The planned migration window begins at 11 PM Saturday and ends at 6 AM Sunday. This schedule remains provisional until infrastructure confirms database capacity. Infrastructure expects to complete its capacity test on Thursday, but the committee did not assign anyone to obtain or circulate the result.
+
+At the end of the meeting, the committee reviewed the attendance list and confirmed that the next steering meeting would use the same video-conference link.

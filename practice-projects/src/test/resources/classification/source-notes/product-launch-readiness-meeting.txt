@@ -1,0 +1,9 @@
+The product team met to review readiness for the beta launch of the new mobile expense-tracking feature. Maya reported that internal testers liked the receipt-scanning flow, although several users were confused by the message shown when a receipt image could not be processed. She said the current wording sounds like the expense was rejected even when only the image upload failed.
+
+Dev agreed to rewrite the error message and add a link that lets users enter the receipt details manually. He expects to open the pull request by Thursday afternoon. Lina will ask five internal testers to review the revised wording after the change reaches the test environment, but no review date was assigned.
+
+The team decided that receipt scanning would remain part of the beta release. However, automatic currency conversion will not be included because exchange-rate validation is still incomplete. Maya will create a backlog item for currency conversion and attach the findings from the validation tests by Friday.
+
+Omar noted that the application store review sometimes takes between two and five business days. The beta is tentatively planned for the 18th, but the date could move if approval takes longer than expected. The team will confirm the public beta date after the store submission has been accepted.
+
+Before ending the meeting, everyone reviewed the beta feedback form. No changes were requested.

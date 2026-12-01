@@ -1,0 +1,328 @@
+{
+  "datasetName": "meeting-statements-golden-dataset",
+  "version": "1.0",
+  "description": "This dataset contains gold standard statements for meeting classification tasks.",
+  "labels": [
+    "action_item",
+    "discussion_highlight",
+    "decision",
+    "deferred_work",
+    "other"
+  ],
+  "examples": [
+    {
+      "id": "engineering-meeting-001",
+      "source": "engineering-sprint-planning.txt",
+      "statement": "Priya said the highest priority is fixing the intermittent timeout issue in the order lookup API because it is affecting checkout during peak traffic",
+      "expectedLabels": [
+        "discussion_highlight"
+      ],
+      "expectedExtraction": {
+        "owner": null,
+        "deliverable": null,
+        "deadline": null
+      },
+      "testCategories": [
+        "problem_identification",
+        "no_explicit_action"
+      ]
+    },
+    {
+      "id": "engineering-meeting-002",
+      "source": "engineering-sprint-planning.txt",
+      "statement": "Arjun agreed to investigate the database query plan and check whether the new index added last month is being used correctly. He said he can share findings by Wednesday.",
+      "expectedLabels": [
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Arjun",
+        "deliverable": "Investigate the database query plan, check whether the new index added last month is being used correctly, and share the findings",
+        "deadline": "Wednesday"
+      },
+      "rationale": "Arjun committed to a specific investigation and a deadline.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "engineering-meeting-003",
+      "source": "engineering-sprint-planning.txt",
+      "statement": "Meera will update the API contract for the customer profile endpoint because the mobile team needs the new loyalty status field before their next release. She will create the pull request by Friday.",
+      "expectedLabels": [
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Meera",
+        "deliverable": "Update the API contract for the customer profile endpoint and create the pull request",
+        "deadline": "Friday"
+      },
+      "rationale": "Meera committed to updating the API contract and provided a specific deadline.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "engineering-meeting-004",
+      "source": "engineering-sprint-planning.txt",
+      "statement": "Daniel mentioned that the deployment pipeline is still taking too long, especially during integration tests. He will review the slow test cases and propose improvements next Monday.",
+      "expectedLabels": [
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Daniel",
+        "deliverable": "Review the slow test cases and propose improvements",
+        "deadline": "next Monday"
+      },
+      "rationale": "Daniel committed to reviewing the slow test cases and proposing improvements, with a specific deadline.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "engineering-meeting-005",
+      "source": "engineering-sprint-planning.txt",
+      "statement": "The team decided not to start the notification-service refactor this sprint because the current production issues are more urgent.",
+      "expectedLabels": [
+        "decision",
+        "deferred_work"
+      ],
+      "expectedExtraction": {
+        "owner": null,
+        "deliverable": null,
+        "deadline": null
+      },
+      "rationale": "The statement reflects a decision made by the team regarding the prioritization of work for the current sprint.",
+      "testCategories": [
+        "decision",
+        "deferred_work",
+        "no_explicit_action"
+      ]
+    },
+    {
+      "id": "restaurant-meeting-001",
+      "source": "restaurant-operation-meeting.txt",
+      "statement": "Several guests praised the new lunch thali, but there were repeated complaints about slow service during the 1 PM rush.",
+      "expectedLabels": [
+        "discussion_highlight"
+      ],
+      "expectedExtraction": {
+        "owner": null,
+        "deliverable": null,
+        "deadline": null
+      },
+      "rationale": "The statement highlights positive feedback about the new lunch thali while also noting concerns about service speed.",
+      "testCategories": [
+        "positive_feedback",
+        "problem_identification",
+        "no_explicit_action"
+      ]
+    },
+    {
+      "id": "restaurant-meeting-002",
+      "source": "restaurant-operation-meeting.txt",
+      "statement": "Several guests praised the new lunch thali, but there were repeated complaints about slow service during the 1 PM rush. Ravi said the kitchen is receiving too many dine-in and delivery orders at the same time, which is causing delays. He will review the kitchen staffing schedule and suggest changes by Friday. ",
+      "expectedLabels": [
+        "discussion_highlight",
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Ravi",
+        "deliverable": "Review kitchen staffing schedule and suggest changes",
+        "deadline": "Friday"
+      },
+      "rationale": "Ravi committed to reviewing the kitchen staffing schedule and suggesting changes, with a specific deadline.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "restaurant-meeting-003",
+      "source": "restaurant-operation-meeting.txt",
+      "statement": "Ravi said the kitchen is receiving too many dine-in and delivery orders at the same time, which is causing delays. He will review the kitchen staffing schedule and suggest changes by Friday. Meena will analyze order data from the delivery platforms to identify the busiest time slots and the most delayed items. She will share the report by Monday morning.",
+      "expectedLabels": [
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Meena",
+        "deliverable": "Analyze order data from the delivery platforms, identify the busiest time slots and the most delayed items, and share the report",
+        "deadline": "Monday morning"
+      },
+      "rationale": "Meena committed to analyzing order data and sharing a report, with a specific deadline.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "restaurant-meeting-004",
+      "source": "restaurant-operation-meeting.txt",
+      "statement": " The team also discussed feedback that the paneer starter was too spicy for some customers. Chef Anand agreed to test a milder version while keeping the original version available on request.",
+      "expectedLabels": [
+        "decision",
+        "discussion_highlight",
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Anand",
+        "deliverable": "Test a milder version of the paneer starter while keeping the original version available on request",
+        "deadline": null
+      },
+      "rationale": "The customer feedback is a discussion highlight. Chef Anand committed to testing a milder version, creating an action item. Keeping the original version available on request represents an operational decision.",
+      "testCategories": [
+        "decision",
+        "no_explicit_deadline",
+        "explicit_owner",
+        "explicit_deliverable"
+      ]
+    },
+    {
+      "id": "restaurant-meeting-005",
+      "source": "restaurant-operation-meeting.txt",
+      "statement": "The team decided to add one temporary server during weekday lunch hours for the next two weeks. Suresh will contact two part-time staff members and confirm availability by tomorrow evening. ",
+      "expectedLabels": [
+        "decision",
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Suresh",
+        "deliverable": "Contact two part-time staff members and confirm availability",
+        "deadline": "tomorrow evening"
+      },
+      "rationale": "The team decided to add a temporary server for two weeks, and Suresh committed to confirming staff availability by tomorrow evening.",
+      "testCategories": [
+        "decision",
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "restaurant-meeting-006",
+      "source": "restaurant-operation-meeting.txt",
+      "statement": "They will review customer wait times again after the trial period before making a permanent staffing change.",
+      "expectedLabels": [
+        "action_item",
+        "deferred_work"
+      ],
+      "expectedExtraction": {
+        "owner": null,
+        "deliverable": "Review customer wait times before making a permanent staffing change",
+        "deadline": "after the trial period"
+      },
+      "rationale": "The team committed to reviewing customer wait times after the trial period, while deferring any permanent staffing change until that review is complete.",
+      "testCategories": [
+        "deferred_work",
+        "no_explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "marketing-meeting-001",
+      "source": "marketing-team-meeting.txt",
+      "statement": "Ananya explained that the main message should focus on time savings, priority support, and better reporting features. She will draft the campaign landing page copy by Thursday and share it with the design team for review.",
+      "expectedLabels": [
+        "discussion_highlight",
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Ananya",
+        "deliverable": "Draft the campaign landing page copy and share it with the design team for review",
+        "deadline": "Thursday"
+      },
+      "rationale": "The campaign's main messaging is a discussion highlight. Ananya committed to drafting and sharing the landing-page copy by Thursday.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "marketing-meeting-002",
+      "source": "marketing-team-meeting.txt",
+      "statement": "Rohit will prepare three email variants for existing customers: one for free users, one for trial users, and one for current paid users who may upgrade. He said the first draft will be ready by Friday afternoon.",
+      "expectedLabels": [
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Rohit",
+        "deliverable": "Prepare first draft of three email variants for existing customers.",
+        "deadline": "Friday afternoon"
+      },
+      "rationale": "Rohit committed to preparing three email variants and provided a specific deadline.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "marketing-meeting-003",
+      "source": "marketing-team-meeting.txt",
+      "statement": "Kavya will coordinate with the design team to create banner graphics for the landing page and email campaign. The design assets should be ready by next Tuesday.",
+      "expectedLabels": [
+        "action_item"
+      ],
+      "expectedExtraction": {
+        "owner": "Kavya",
+        "deliverable": "Coordinate with the design team to create banner graphics for the landing page and email campaign",
+        "deadline": "next Tuesday"
+      },
+      "rationale": "Kavya committed to coordinating with the design team to create banner graphics, with a specific deadline.",
+      "testCategories": [
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "marketing-meeting-004",
+      "source": "marketing-team-meeting.txt",
+      "statement": "The team agreed to avoid mentioning final pricing until the finance team confirms the discount structure. Nisha will check with finance and provide the approved pricing details by Monday.",
+      "expectedLabels": [
+        "action_item",
+        "decision"
+      ],
+      "expectedExtraction": {
+        "owner": "Nisha",
+        "deliverable": "Check with finance and provide the approved pricing details",
+        "deadline": "Monday"
+      },
+      "rationale": "The team made a decision to avoid mentioning final pricing, and Nisha committed to checking with finance and providing approved pricing details, with a specific deadline.",
+      "testCategories": [
+        "decision",
+        "deferred_work",
+        "explicit_owner",
+        "explicit_deliverable",
+        "explicit_deadline"
+      ]
+    },
+    {
+      "id": "marketing-meeting-005",
+      "source": "marketing-team-meeting.txt",
+      "statement": "The campaign launch is tentatively planned for the 28th, but the date may change if pricing approval is delayed.",
+      "expectedLabels": [
+        "discussion_highlight"
+      ],
+      "expectedExtraction": {
+        "owner": null,
+        "deliverable": null,
+        "deadline": null
+      },
+      "rationale": "The statement highlights the tentative campaign launch date and notes that it may change based on pricing approval, indicating deferred work.",
+      "testCategories": [
+        "discussion_highlight",
+        "no_explicit_action"
+      ]
+    }
+  ]
+}
